@@ -4,3 +4,4 @@ langchain_ollama
 langchain_core
 PyMuPDF
 langchain_text_splitters
+langchain_community
